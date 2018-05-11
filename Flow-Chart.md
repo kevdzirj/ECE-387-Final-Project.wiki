@@ -1,1 +1,1 @@
-This is the flow chart
+![](https://github.com/kevdzirj/ECE-387-Final-Project/blob/master/flow%20chart%201.PNG)
