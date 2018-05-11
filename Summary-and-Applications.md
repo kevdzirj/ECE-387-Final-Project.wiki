@@ -7,6 +7,4 @@ Testing the passcode:
 Once the switch is switched, the LCD screen will display "passcode?".  This is asking the user to repeat the 3 hand placements in the correct order.  Each hand placement will display the corresponding number on the LCD screen and play the right sound on the piezo.  If the passcode is displayed incorrectly, the LCD screen will say to try again.  If the passcode is displayed correctly, then the LCD screen will say motor on and the servo motor will turn 180 degrees.
 
 
-
-
-An example of this in the real world would be after the passcode is set, relaying the passcode back would be able to unlock a door or start a car without requiring the use of a physical key.
+Applications for this system are any systems that requires a key for entry.  An example of this in the real world would be after the passcode is set, relaying the passcode back would result in unlocking a door.  It could also work to start a car or even unlocking a gate in an exclusive home development.
