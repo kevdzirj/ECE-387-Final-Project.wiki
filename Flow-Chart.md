@@ -3,3 +3,5 @@ This flow chart shows the order of events that take place for the system to work
 
 ![](https://github.com/kevdzirj/ECE-387-Final-Project/blob/master/flow%20chart%201.PNG)
 
+![](https://github.com/kevdzirj/ECE-387-Final-Project/blob/master/flow%20chart%202.PNG)
+
