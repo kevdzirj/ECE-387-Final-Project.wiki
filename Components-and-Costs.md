@@ -1,3 +1,1 @@
-These are the components and costs needed to create this project.
-
-![](https://github.com/kevdzirj/ECE-387-Final-Project/blob/master/amazon%20list.PNG)
+https://github.com/kevdzirj/ECE-387-Final-Project/blob/master/bill%20and%20materials%20final.PNG
