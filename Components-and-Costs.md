@@ -1,1 +1,1 @@
-https://github.com/kevdzirj/ECE-387-Final-Project/blob/master/bill%20and%20materials%20final.PNG
+![](https://github.com/kevdzirj/ECE-387-Final-Project/blob/master/bill%20and%20materials%20final.PNG)
